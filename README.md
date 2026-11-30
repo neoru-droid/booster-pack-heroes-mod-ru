@@ -1,5 +1,7 @@
 # Booster Pack Heroes - Мод-меню и таблица .CT
 
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/booster-pack-heroes/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/955a2671-c452-4955-b234-15400619ae78)**
+
 Стартовый запас валют, неуязвимая башня, урон курсора, 100% фольгированные и гигантские карты в бустерах + сохранение и `.CT` (`v1.0`, версия `1.0.30d`, Windows, Steam Deck и macOS).
 
 ## Скачать
