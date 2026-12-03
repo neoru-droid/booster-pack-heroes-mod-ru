@@ -16,14 +16,14 @@ Interface: RU (EN update planned)
 ## Install
 
 1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+2. On Windows extract and use `version.dll` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
-VirusTotal: [1/66](https://www.virustotal.com/gui/file/469d88b6250f68f96236d045b1818d5941086d2e731170fe46338da117879cf7) (`BoosterPackHeroes-Trainer-RU-v1.0.zip`)
+VirusTotal: [0/66](https://www.virustotal.com/gui/file/8dc977a0336814290ece7d21beed38c95a1f789be1a2b3030e74731f7bedfb1f) (`BoosterPackHeroes-ModMenu-RU-v1.1.zip`)
 
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/booster-pack-heroes/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/955a2671-c452-4955-b234-15400619ae78)
+- [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/955a2671-c452-4955-b234-15400619ae78)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
@@ -46,7 +46,7 @@ VirusTotal: [1/66](https://www.virustotal.com/gui/file/469d88b6250f68f96236d045b
 ![Booster Pack Heroes - Мод-меню](docs/screenshots/cover_wide.png)
 
 ## Установка
-1. **Windows:** закройте игру, распакуйте архив и запустите `BoosterPackHeroes-Trainer-Setup.exe` -> **«Установить мод-меню»**.
+1. **Windows:** закройте игру, распакуйте архив и запустите `version.dll (0 .exe)` -> **«Установить мод-меню»**.
 2. **Steam Deck / Linux (Proton):** распакуйте архив, выполните `sh install-steamdeck.sh` и добавьте в параметры запуска Steam: `WINEDLLOVERRIDES="version=n,b" %command%`.
 3. **macOS:** откройте `install-macos.command` (Wine / CrossOver / Whisky) или используйте `blackbox_save_v1.json` для нативной `.app`.
 4. **В игре:** `F1` или `L3 + R3` открывает окно, `Alt+1..8` запускают быстрые команды.
