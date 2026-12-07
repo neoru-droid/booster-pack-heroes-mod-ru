@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/booster-pack-heroes/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/955a2671-c452-4955-b234-15400619ae78)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/booster-pack-heroes/)
 
 # Booster Pack Heroes - Mod Menu & Cheat Engine Table (.CT)
 
 In-game mod menu, .CT table, and starter save: all 6 currencies, invincible tower, cursor damage, and 100% foil and giant cards in boosters.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/booster-pack-heroes/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/booster-pack-heroes-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/955a2671-c452-4955-b234-15400619ae78)
 
 Interface: RU (EN update planned)
 
@@ -15,16 +19,15 @@ Interface: RU (EN update planned)
 
 ## Install
 
-1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows extract and use `version.dll` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+1. Download the latest archive from the Showcase page (or the GitHub Releases mirror) and extract the full folder.
+2. On Windows extract and use `version.dll`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [0/66](https://www.virustotal.com/gui/file/8dc977a0336814290ece7d21beed38c95a1f789be1a2b3030e74731f7bedfb1f) (`BoosterPackHeroes-ModMenu-RU-v1.1.zip`)
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/booster-pack-heroes/)
+- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/booster-pack-heroes/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/955a2671-c452-4955-b234-15400619ae78)
-- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
 
@@ -34,19 +37,22 @@ VirusTotal: [0/66](https://www.virustotal.com/gui/file/8dc977a0336814290ece7d21b
 
 # Booster Pack Heroes - Мод-меню и таблица .CT
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/booster-pack-heroes/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/955a2671-c452-4955-b234-15400619ae78)**
-
 Стартовый запас валют, неуязвимая башня, урон курсора, 100% фольгированные и гигантские карты в бустерах + сохранение и `.CT` (`v1.0`, версия `1.0.30d`, Windows, Steam Deck и macOS).
 
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/booster-pack-heroes/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/booster-pack-heroes-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/955a2671-c452-4955-b234-15400619ae78) · [Telegram @neoru_droid](https://t.me/neoru_droid)
+
 ## Скачать
-- **[Скачать мод-меню v1.0 (ZIP)](https://github.com/neoru-droid/booster-pack-heroes-mod-ru/releases/download/v1.0.0/BoosterPackHeroes-Trainer-RU-v1.0.zip)** · [Таблица .CT и сохранение на GitHub Releases](https://github.com/neoru-droid/booster-pack-heroes-mod-ru/releases)
-- **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/955a2671-c452-4955-b234-15400619ae78)**
-- **Обновления и поддержка:** все сборки открыты; следить за фиксами под патчи Steam и поддержать проект можно на [Boosty](https://boosty.to/cd_tixo)
+
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/booster-pack-heroes/)**
+- Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/booster-pack-heroes-mod-ru/releases/latest)
+- Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/955a2671-c452-4955-b234-15400619ae78) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Booster Pack Heroes - Мод-меню](docs/screenshots/cover_wide.png)
 
 ## Установка
-1. **Windows:** закройте игру, распакуйте архив и запустите `version.dll (0 .exe)` -> **«Установить мод-меню»**.
+1. **Windows:** закройте игру, распакуйте архив и запустите `version.dll` -> **«Установить мод-меню»**.
 2. **Steam Deck / Linux (Proton):** распакуйте архив, выполните `sh install-steamdeck.sh` и добавьте в параметры запуска Steam: `WINEDLLOVERRIDES="version=n,b" %command%`.
 3. **macOS:** откройте `install-macos.command` (Wine / CrossOver / Whisky) или используйте `blackbox_save_v1.json` для нативной `.app`.
 4. **В игре:** `F1` или `L3 + R3` открывает окно, `Alt+1..8` запускают быстрые команды.
